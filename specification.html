@@ -126,7 +126,8 @@
         <p>
           The AGLDWG identifies Semantic Web objects with IRI-based persistent identifiers. For this reason:
         </p>
-        <p class="req">
+        <p class="req" id="2.1.1">
+          <a class="frag" href="#2.1.1" aria-label="Link to requirement 2.1.1">&#167;</a>
           2.1.1 Each ontology <em>MUST</em> be identified by an IRI
         </p>
         <p>
@@ -137,50 +138,60 @@
         <p>
           To avoid unnecessary complexity, this profile requires that:
         </p>
-        <p class="req">
+        <p class="req" id="2.1.2">
+          <a class="frag" href="#2.1.2" aria-label="Link to requirement 2.1.2">&#167;</a>
           2.1.2 Each ontology <em>MUST</em> be presented as a single <code>owl:Ontology</code> object
         </p>
         <p>
           For ease of data management:
         </p>
-        <p class="req">
+        <p class="req" id="2.1.3">
+          <a class="frag" href="#2.1.3" aria-label="Link to requirement 2.1.3">&#167;</a>
           2.1.3 Each ontology <em>MUST</em> be presented in a single file which does not contain information other than that which is directly part of the ontology and the file is considered the point-of-truth
         </p>
         <p>
           To ensure each ontology can be catalogued effectively and governed:
         </p>
-        <p class="req">
+        <p class="req" id="2.1.4">
+          <a class="frag" href="#2.1.4" aria-label="Link to requirement 2.1.4">&#167;</a>
           2.1.4 Each ontology <em>MUST</em> have exactly one title indicated using either the <code>skos:prefLabel</code> or <code>sdo:name</code> property that must be an <code>xsd:string</code> or <code>rdf:langString</code> literal value
         </p>
-        <p class="req">
+        <p class="req" id="2.1.5">
+          <a class="frag" href="#2.1.5" aria-label="Link to requirement 2.1.5">&#167;</a>
           2.1.5 Each ontology <em>MUST</em> have exactly one definition value indicated using either the <code>skos:definition</code> or <code>sdo:description</code> property that must be a text literal value
         </p>
-        <p class="req">
+        <p class="req" id="2.1.6">
+          <a class="frag" href="#2.1.6" aria-label="Link to requirement 2.1.6">&#167;</a>
           2.1.6 Each ontology <em>MUST</em> have exactly one created date and exactly one modified date indicated using the <code>sdo:dateCreated</code> and <code>sdo:dateModified</code> properties respectively, with <code>xsd:date</code>, <code>xsd:dateTime</code>, <code>xsd:dateTimeStamp</code> or <code>xsd:gYearMonth</code> literal values. Each ontology <em>MUST</em> have exactly one issued date indicated using <code>sdo:dateIssued</code> with an <code>xsd:date</code>, <code>xsd:dateTime</code> or <code>xsd:dateTimeStamp</code> literal value.
         </p>      
-        <p class="req">
+        <p class="req" id="2.1.7">
+          <a class="frag" href="#2.1.7" aria-label="Link to requirement 2.1.7">&#167;</a>
           2.1.7 Each ontology <em>MUST</em> have at least one creator, indicated using <code>sdo:creator</code> and at least one <code>sdo:publisher</code> property that must be IRI values indicating agents, that is instances of <code>sdo:Person</code>, <code>sdo:Organization</code> or a subclass of either
         </p>
-        <p class="req">
+        <p class="req" id="2.1.8">
+          <a class="frag" href="#2.1.8" aria-label="Link to requirement 2.1.8">&#167;</a>
           2.1.8 Each ontology <em>MAY</em> have any number of contributors, indicated using the <code>sdo:contributor</code> property that must be an IRI value indicating an agent, that is an instance of <code>sdo:Person</code>, <code>sdo:Organization</code> or a subclass of either
         </p>        
         <p>
           To be able to link ontologies to their non-ontology source information:
         </p>
-        <p class="req">
+        <p class="req" id="2.1.9">
+          <a class="frag" href="#2.1.9" aria-label="Link to requirement 2.1.9">&#167;</a>
           2.1.9 Provenance for an <code>owl:Ontology</code> <em>MUST</em> be indicated by at least one of the following properties: <code>skos:historyNote</code>, <code>dcterms:source</code> or <code>prov:wasDerivedFrom</code>.
         </p>
         <p>
           If an ontology is based on another Semantic Web resource, such as an ontology or a vocabulary, <code>prov:wasDerivedFrom</code> should be used to indicate that resource's IRI. If the ontology is based on a resource that is identified by an IRI but which is not a Semantic Web resource, <code>dcterms:source</code> should be used to indicate the resource's IRI. If the ontology is based on something which cannot be identified by IRI, a statement about the thing should be given in a literal value indicated with the <code>skos:historyNote</code> property. If the ontology is not based on any other resource or source of information, i.e. this ontology is its only expression, this should be communicated by use of the <code>skos:historyNote</code> indicating the phrase "This ontology is expressed for the first time here".
         </p>
         <p>To keep track of versions:</p>
-        <p class="req">
+        <p class="req" id="2.1.10">
+          <a class="frag" href="#2.1.10" aria-label="Link to requirement 2.1.10">&#167;</a>
           2.1.10 OWL ontologies <em>SHOULD</em> indicate a version using the property <code>owl:versionIRI</code> with an IRI object.</p>
         <p>
           In OWL, categories of things are called <em>classes</em>, relations between things <em>properties</em>, objects <em>individuals</em> and statements in general <em>axioms</em> (see the OWL Primer<sup><a href="#owl2-primer">ref</a></sup>).
         </p>
         <p>To assist users locating additional online resources:</p>
-        <p class="req">
+        <p class="req" id="2.1.11">
+          <a class="frag" href="#2.1.11" aria-label="Link to requirement 2.1.11">&#167;</a>
           2.1.11 OWL ontologies <em>SHOULD</em> indicate any online version controlled source code repository storing the ontology and related content using the <code>sdo:codeRepository</code> property with an <code>xsd:anyURI</code> object.
         </p>
         <p>
@@ -188,25 +199,30 @@
         <p>
           To ensure that permissions and obligations of use are understood:
         </p>
-        <p class="req">
+        <p class="req" id="2.1.12">
+          <a class="frag" href="#2.1.12" aria-label="Link to requirement 2.1.12">&#167;</a>
           2.1.12 Ontologies <em>SHOULD</em> present a license for its use indicated with the <code>sdo:license</code> predicate preferentially indicating the IRI of a license, if in RDF form, or a literal URL (datatype <code>xsd:anyURI</code>) if online but not in RDF form or as literal text (xsd:string) if the license is neither in RDF form nor online
         </p>
-        <p class="req">
+        <p class="req" id="2.1.13">
+          <a class="frag" href="#2.1.13" aria-label="Link to requirement 2.1.13">&#167;</a>
           2.1.13 Ontologies <em>MAY</em> present usage information alongside license information using the <code>sdo:usageInfo</code> property indicating literal text.
         </p>        
-        <p class="req">
+        <p class="req" id="2.1.14">
+          <a class="frag" href="#2.1.14" aria-label="Link to requirement 2.1.14">&#167;</a>
           2.1.14 Ontologies <em>SHOULD</em> present rights-holding information indicated with properties <code>sdo:copyrightHolder</code>, <code>sdo:copyrightNotice</code> and <code>sdo:copyrightYear</code>. <code>sdo:copyrightHolder</code> may be used with a text object or, preferably, an <code>sdo:Person</code> or <code>sdo:Organization</code> object.
         </p>
         <p>
           To ensure non-trivial ontologies:
         </p>
-        <p class="req">
+        <p class="req" id="2.1.15">
+          <a class="frag" href="#2.1.15" aria-label="Link to requirement 2.1.15">&#167;</a>
           2.1.15 Ontologies <em>MUST</em> present at least one <code>owl:Class</code> or <code>rdfs:Property</code> or <code>owl:NamedIndividual</code> or <code>owl:Axiom</code> within the ontology file.
         </p>        
         <p>
           To ensure that all the elements within this ontology are linked to an ontology object:
         </p>
-        <p class="req">
+        <p class="req" id="2.1.16">
+          <a class="frag" href="#2.1.16" aria-label="Link to requirement 2.1.16">&#167;</a>
           2.1.16 All <code>owl:Class</code>, <code>rdfs:Property</code> and specialised OWL property types, <code>owl:NamedIndividual</code> and <code>owl:Axiom</code> instances <em>MUST</em> indicate the ontology that defines them with the <code>rdfs:isDefinedBy</code> property.
         </p>
         <p><strong>NOTE</strong>: not all of the ontology elements used within <em>this</em> ontology need be defined by it: it is expected that ontologies will reuse elements from other ontologies and, when they do, the elements reused should indicate their original defining ontology with the <code>rdfs:isDefinedBy</code> property.</p>
@@ -219,34 +235,40 @@
         <p>
           To ensure that each element is identifiable and their meaning isn't obscure or lost:
         </p>
-        <p class="req">
+        <p class="req" id="2.2.1">
+          <a class="frag" href="#2.2.1" aria-label="Link to requirement 2.2.1">&#167;</a>
           2.2.1 Each element instance <em>MUST</em> have at least one title indicated using either the <code>skos:prefLabel</code> or <code>sdo:name</code> property that must be an <code>xsd:string</code> or <code>rdf:langString</code> literal value. Only one value per language is allowed if language tags are used.
         </p>
         <p>NOTE: the use of <code>skos:prefLabel</code> is preferred over the use of <code>rdfs:label</code> or <code>dcterms:title</code> or similar as it is clear that the property indicates the class' primary label and thus secondary labels are explicitly provisioned for with <code>skos:altLabel</code>, however <code>sdo:name</code> is also permitted to facilitate use of the <code>schema.org</code> namespace only.</p>
-        <p class="req">
+        <p class="req" id="2.2.2">
+          <a class="frag" href="#2.2.2" aria-label="Link to requirement 2.2.2">&#167;</a>
           2.2.2 Each element instance <em>MUST</em> have at least one definition indicated using the <code>skos:definition</code> or <code>sdo:description</code> property that must be a language-typed text literal value. Only one value per language is allowed.
         </p>
         <p>NOTE: the use of <code>skos:definition</code> is preferred over the use of <code>rdfs:comment</code> or <code>dcterms:description</code> or similar as it is clear that the property <em>defines</em>, rather than just providing other, non-normative information, however <code>sdo:description</code> is also permitted to facilitate use of the <code>schema.org</code> namespace only.</p>
         <p>
           To preserve derivation lineage:
         </p>
-        <p class="req">
+        <p class="req" id="2.2.3">
+          <a class="frag" href="#2.2.3" aria-label="Link to requirement 2.2.3">&#167;</a>
           2.2.3 Provenance for an element, if different from that of the <code>owl:Ontology</code> being validated, <em>SHOULD</em> be indicated by at least one of the following properties: <code>skos:historyNote</code>, <code>dcterms:source</code> or <code>prov:wasDerivedFrom</code>.
         </p>
         <p>
           To assist with understanding of how to use classes:
         </p>
-        <p class="req">
+        <p class="req" id="2.2.4">
+          <a class="frag" href="#2.2.4" aria-label="Link to requirement 2.2.4">&#167;</a>
           2.2.4 Each element in an ontology <em>SHOULD</em> have at least one example of use indicated with a <code>skos:example</code> property that should be a text literal, preferably showing RDF source code.
         </p>
-        <p class="req">
+        <p class="req" id="2.2.5">
+          <a class="frag" href="#2.2.5" aria-label="Link to requirement 2.2.5">&#167;</a>
           2.2.5 Each element in an ontology <em>SHOULD</em> indicate any non-IRI persistent identifiers with <code>sdo:identifier</code> properties. Custom datatypes may be implemented for identifiers, in line with the advice for the use of <code>skos:notation</code><sup><a href="https://www.w3.org/TR/skos-primer/#secnotations">ref</a>.</sup>
         </p>        
       </section>
       <section id="class">
         <h3>2.3 Class</h3>
         <p>To keep with OWL ontology notational convention:</p>
-        <p class="req">
+        <p class="req" id="2.3.1">
+          <a class="frag" href="#2.3.1" aria-label="Link to requirement 2.3.1">&#167;</a>
           2.3.1 Each <code>owl:Class</code> instance's IRI's unique element <em>SHOULD</em> be presented in uppercase-leading CamelCase and in the singular form, e.g. for a class indicating school students, <code>SchoolStudent</code>, not <code>schoolstudent</code> or <code>schoolStudent</code> or <code>SchoolStudents</code>.
         </p>       
       </section>
@@ -254,21 +276,24 @@
         <h3>2.4 Property</h3>
         <p>NOTE: OWL ontologies typically define specialised forms of <code>rdfs:Property</code>, such as <code>owl:ObjectProperty</code> and <code>owl:DatatypeProperty</code> however the requirements here are for all forms of property thus this specification uses only <code>rdfs:Property</code>.</p>
         <p>To keep with OWL ontology notational convention:</p>
-        <p class="req">
+        <p class="req" id="2.4.1">
+          <a class="frag" href="#2.4.1" aria-label="Link to requirement 2.4.1">&#167;</a>
           2.4.1 Each <code>rdfs:Property</code> instance's IRI's unique element <em>SHOULD</em> be presented in lowercase-leading CamelCase, e.g. for a property indicating a parent, <code>hasParent</code>, not <code>hasparent</code> or <code>HasParent</code>
         </p>
       </section>
       <section id="named-individual">
         <h3>2.5 Named Individual</h3>
         <p>To keep with OWL ontology notational convention:</p>
-        <p class="req">
+        <p class="req" id="2.5.1">
+          <a class="frag" href="#2.5.1" aria-label="Link to requirement 2.5.1">&#167;</a>
           2.5.1 Each <code>owl:NamedIndividual</code> instance's IRI's unique element <em>SHOULD</em> be presented in lowercase-leading CamelCase, e.g. for a Named Individual called Julius Caesar, <code>juliusCaesar</code>, not <code>JuliusCaesar</code> or <code>juliuscaesar</code>
         </p>
       </section>
       <section id="axiom">
         <h3>2.6 Axiom</h3>
         <p>To keep with OWL ontology notational convention:</p>
-        <p class="req">
+        <p class="req" id="2.6.1">
+          <a class="frag" href="#2.6.1" aria-label="Link to requirement 2.6.1">&#167;</a>
           2.6.1 Each <code>owl:Axiom</code> instance, if identified with an IRI, <em>SHOULD</em> have that IRI's unique element presented in uppercase-leading CamelCase and in the singular form, e.g. for an axiom indicating that a Man is a Person, <code>ManIsAPerson</code>, not <code>manIsAPerson</code> or <code>manisaperson</code> or <code>man-is-a-person</code>.
         </p>          
       </section>       
@@ -278,25 +303,30 @@
         <p>
           To represent agents as Semantic Web objects, not just literal text values:
         </p>
-        <p class="req">
+        <p class="req" id="2.7.1">
+          <a class="frag" href="#2.7.1" aria-label="Link to requirement 2.7.1">&#167;</a>
           2.7.1 Each agent associated with an ontology <em>MUST</em> be typed as an <code>sdo:Person</code>, <code>sdo:Organization</code> or a subclass of either
         </p>
         <p>
           To ensure human readability and association of agents with their non-Semantic Web (real world) form:
         </p>
-        <p class="req">
+        <p class="req" id="2.7.2">
+          <a class="frag" href="#2.7.2" aria-label="Link to requirement 2.7.2">&#167;</a>
           2.7.2 Each agent <em>MUST</em> indicate exactly one name property with the <code>sdo:name</code> property that must be a text literal value
         </p>
         <p>
           To ensure that agents are linked to non-Semantic Web forms of identification:
         </p>
-        <p class="req">
+        <p class="req" id="2.7.3">
+          <a class="frag" href="#2.7.3" aria-label="Link to requirement 2.7.3">&#167;</a>
           2.7.3 Each agent <em>MUST</em> indicate either a <code>sdo:url</code> (for organizations) or a <code>sdo:email</code> (for people) property with a URL or email value
         </p>
-        <p class="req">
+        <p class="req" id="2.7.4">
+          <a class="frag" href="#2.7.4" aria-label="Link to requirement 2.7.4">&#167;</a>
           2.7.4 One agent <em>MAY</em> be affiliated with another using schema.org agent/agent linking properties, such as <code>sdo:affiliation</code> between persons and organisations or <code>sdo:parentOrganization</code> and similar between organizations.
         </p>       
-        <p class="req">
+        <p class="req" id="2.7.5">
+          <a class="frag" href="#2.7.5" aria-label="Link to requirement 2.7.5">&#167;</a>
           2.7.5 Other schema.org Agent properties, such as <code>sdo:honorificPrefix</code> and so on may be used for additional agent information
         </p>      
       </section>
